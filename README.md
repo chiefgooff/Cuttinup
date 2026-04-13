@@ -1,2 +1,2 @@
 # Cuttinup
-Next Generation Content Creation Sutie
+Next Generation Content Creation Suite
